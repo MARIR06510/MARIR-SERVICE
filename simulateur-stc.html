@@ -199,6 +199,13 @@
   .res .tot{margin-top:16px;padding-top:14px;border-top:1px solid rgba(255,255,255,.15);display:flex;justify-content:space-between;align-items:baseline;gap:10px}
   .res .tot span{font-size:.72rem;letter-spacing:.07em;text-transform:uppercase;color:#e6c39a}
   .res .tot strong{font-family:'Fraunces',serif;font-weight:400;font-size:1.9rem;color:#fff;white-space:nowrap}
+  .res .hon{margin-top:14px;padding-top:12px;border-top:1px dashed rgba(255,255,255,.25)}
+  .res .hon .rw b{color:#e6c39a}
+  .res .hon .grand{margin-top:10px;padding:12px 14px;border-radius:8px;background:rgba(255,255,255,.08);display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+  .res .hon .grand span{font-size:.72rem;letter-spacing:.07em;text-transform:uppercase;color:#e6c39a}
+  .res .hon .grand strong{font-family:'Fraunces',serif;font-weight:400;font-size:1.6rem;color:#fff;white-space:nowrap}
+  .res .hon .hn{margin:8px 0 0;font-size:.78rem;color:#cdd6e6}
+  @media print{.res .hon .grand strong,.res .hon .rw b{color:#000}}
   .res .legal{font-size:.74rem;color:#9aa3b8;margin-top:14px;line-height:1.5}
   .res .acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
   .res .acts a,.res .acts button{flex:1 1 auto;text-align:center;font:inherit;font-size:.82rem;padding:11px 14px;border-radius:2px;border:1px solid rgba(255,255,255,.25);background:transparent;color:#e8ecf5;cursor:pointer;text-decoration:none}
@@ -274,6 +281,11 @@
         <h2>Droits du STC</h2>
         <div class="rows" id="rows"></div>
         <div class="tot"><span>Total à régler au STC</span><strong id="total">0,00 €</strong></div>
+        <div class="hon" id="hon" hidden>
+          <div class="rw"><span>Honoraires Marir Service Admin</span><b id="honv"></b></div>
+          <div class="grand"><span>Total estimé, taxes et honoraires</span><strong id="grand"></strong></div>
+          <p class="hn" id="honn"></p>
+        </div>
         <p class="legal">Estimation indicative du barème 2026 du Service des Titres de Circulation. Seul le montant retenu par le STC à la réception du dossier fait foi.</p>
         <div class="acts"><button type="button" onclick="copyDetail(this)">Copier le détail</button><button type="button" onclick="window.print()">Imprimer</button><a class="pri" href="06-contact.html">Nous contacter</a></div>
       </aside>
@@ -282,13 +294,28 @@
     <div class="xlinks" style="margin:22px 0 40px"><a href="03-stc-monaco.html">← STC — Véhicules Monaco</a><a href="simulateur-ants.html">Simulateur ANTS — véhicule France →</a></div>
   </div>
 </main>
+<script src="honoraires.js"></script>
 <script>
 const fmt=n=>n.toLocaleString('fr-FR',{minimumFractionDigits:2,maximumFractionDigits:2})+' €';
+function showHon(taxes){
+  const H=window.HONORAIRES||{},N=window.HONORAIRES_NOTES||{},k=window.__hkey,v=(H[k]||'').trim(),box=document.getElementById('hon');
+  if(!v){box.hidden=true;return}
+  const m=v.match(/(\d[\d\s]*(?:[.,]\d+)?)\s*€/),from=/^à partir/i.test(v);
+  let g='',note=(N[k]||'').replace(/\s*Hors droits et taxes de l'administration\.?/i,'').trim();
+  if(m){const n=parseFloat(m[1].replace(/\s/g,'').replace(',','.'));g=(from?'dès ':'')+fmt(taxes+n)}
+  else{note=(note?note+' ':'')+'Honoraires établis sur devis selon votre dossier.'}
+  document.getElementById('honv').textContent=v;
+  document.getElementById('grand').textContent=g;document.querySelector('#hon .grand').style.display=g?'':'none';
+  document.getElementById('honn').textContent=note;
+  box.hidden=false;
+  window.__txt+='\nHonoraires Marir Service Admin : '+v+(g?'\nTOTAL ESTIMÉ (taxes + honoraires) : '+g:'');
+}
 function render(rows,total,id){
   const box=document.getElementById('rows');
   box.innerHTML=rows.length?rows.map(r=>'<div class="rw'+(r[2]?' mute':'')+'"><span>'+r[0]+'</span><b>'+r[1]+'</b></div>').join(''):'<p class="empty">Sélectionnez votre démarche pour afficher le détail.</p>';
   document.getElementById('total').textContent=fmt(total);
   window.__txt=rows.map(r=>r[0]+' : '+r[1]).join('\n')+'\nTOTAL : '+fmt(total);
+  showHon(total);
 }
 function copyDetail(btn){
   const t='Marir Service Admin — estimation des taxes officielles\n'+(window.__txt||'');
@@ -333,6 +360,7 @@ function calc(){
   }else{
     document.querySelectorAll('#optsf input:checked').forEach(c=>{const a=parseFloat(c.dataset.a);rows.push([c.dataset.n,fmt(a)]);t+=a});
   }
+  window.__hkey=dem==='__imm'?'stc-neuf':dem;
   render(rows,t);
 }
 document.querySelectorAll('input[name=prof]').forEach(r=>r.addEventListener('change',build));

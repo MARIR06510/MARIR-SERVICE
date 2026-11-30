@@ -527,7 +527,56 @@ div.wrap:has(>details.cat-fold){max-width:1136px!important;margin:0 auto!importa
 .cat-fold .doc-list{padding:0 20px 20px!important}
 .cat-fold .doc-list li{color:#33415C!important}
 @media(max-width:640px){.cat-fold details.svc summary{grid-template-columns:1fr 34px}.cat-fold details.svc summary .svc-tag{grid-column:1;grid-row:2;justify-self:start;white-space:normal}.cat-fold details.svc summary::after{grid-column:2;grid-row:1/span 2}}
-</style></head>
+</style><style id="haut-de-gamme-v3">
+/* ===== haut de gamme v3 ===== */
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+::selection{background:#C98F5E;color:#0A1220}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #C98F5E;outline-offset:3px}
+.cx .hero h1,.cx h2,.cx .cat h3,.cx .step h3,.tf-p{font-variation-settings:"opsz" 144,"SOFT" 30;text-wrap:balance}
+.cx .lead{text-wrap:pretty}
+/* hero : panneau d'accès rapide */
+.hp{position:absolute;z-index:3;right:max(32px,calc((100vw - 1200px)/2 + 32px));bottom:64px;width:330px;background:rgba(8,14,26,.58);-webkit-backdrop-filter:blur(16px) saturate(1.2);backdrop-filter:blur(16px) saturate(1.2);border:1px solid rgba(201,143,94,.32);border-top:2px solid #C98F5E;padding:20px 22px 14px;color:#F3EDE2;animation:in 1s .55s both cubic-bezier(.2,.7,.2,1)}
+.hp h2{font:400 1.12rem/1.2 var(--serif);letter-spacing:0;margin:0 0 6px;max-width:none;color:#F3EDE2}
+.hp ul{list-style:none;margin:0;padding:0}
+.hp li+li{border-top:1px solid rgba(243,237,226,.12)}
+.hp li a{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 0;color:#F3EDE2;text-decoration:none;font-size:.95rem;transition:color .2s,padding .25s}
+.hp li a::after{content:"";width:18px;height:1px;background:#C98F5E;position:relative;flex:none;transition:width .25s}
+.hp li a:hover{color:#EDC9A3;padding-left:6px}.hp li a:hover::after{width:30px}
+.hp .hp-sim{display:flex;gap:16px;flex-wrap:wrap;margin:6px 0 0;padding-top:12px;border-top:1px solid rgba(201,143,94,.4);font-size:.8rem}
+.hp .hp-sim a{font-size:.82rem;line-height:1.3;color:#EDC9A3;text-decoration:none;border-bottom:1px solid rgba(237,201,163,.4)}
+.hp .hp-sim a:hover{border-bottom-color:#EDC9A3}
+@media(max-width:1180px){.hp{display:none}}
+/* catégories : mouvement sobre */
+.cx .cat img{transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.cx .cat:hover img{transform:scale(1.045)}
+/* honoraires */
+.tf{background:var(--nuit);color:var(--ivoire);padding:104px 0;position:relative}
+.tf::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:linear-gradient(90deg,transparent,rgba(201,143,94,.7),transparent)}
+.cx .tf h2{color:var(--ivoire);max-width:21ch}
+.cx .tf .lead{color:#A9B7CD;max-width:56ch;margin-bottom:56px}
+.tf-grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(243,237,226,.16)}
+.tf-i{display:flex;flex-direction:column;gap:10px;padding:34px 28px 32px 0;margin-right:28px;border-bottom:1px solid rgba(243,237,226,.16);text-decoration:none;color:var(--ivoire);position:relative;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.tf-i+.tf-i{padding-left:28px;border-left:1px solid rgba(243,237,226,.16)}
+.tf-i:last-child{margin-right:0}
+.tf-l{font-size:.93rem;color:#C5D0E2;min-height:2.9em;line-height:1.45}
+.tf-p{font:300 clamp(2.4rem,3.6vw,3.3rem)/1 var(--serif);letter-spacing:-.025em;color:#F3EDE2;display:flex;align-items:baseline;gap:8px;font-variant-numeric:lining-nums}
+.tf-p small{font:400 .9rem var(--sans,inherit);letter-spacing:0;color:#C98F5E}
+.tf-s{font-size:.82rem;color:#8FA1BD}
+.tf-i::after{content:"";position:absolute;left:0;bottom:-1px;width:0;height:2px;background:#C98F5E;transition:width .45s cubic-bezier(.2,.7,.2,1)}
+.tf-i+.tf-i::after{left:28px}
+.tf-i:hover::after{width:calc(100% - 28px)}
+.tf-act{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;margin-top:36px}
+.tf-act .btn{padding:14px 24px}
+.tf-note{margin:22px 0 0;font-size:.82rem;color:#8FA1BD;max-width:70ch}
+@media(max-width:980px){.tf{padding:76px 0}.tf-grid{grid-template-columns:1fr 1fr}.tf-i,.tf-i+.tf-i{margin:0;padding:26px 18px 26px 0;border-left:0}.tf-i:nth-child(even){padding-left:22px;border-left:1px solid rgba(243,237,226,.16)}.tf-i+.tf-i::after{left:0}.tf-i:nth-child(even)::after{left:22px}}
+@media(max-width:520px){.tf-grid{grid-template-columns:1fr}.tf-i:nth-child(even){padding-left:0;border-left:0}.tf-i:nth-child(even)::after{left:0}.tf-l{min-height:0}.tf-act .btn{width:100%}}
+/* méthode : repères plus lisibles */
+.cx .step h3{font-size:1.5rem}
+.cx .step p{font-size:1rem}
+@media print{.hp{display:none}}
+</style>
+</head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5M5.5 10v9.5h13V10M10 19.5v-5h4v5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
@@ -571,7 +620,12 @@ div.wrap:has(>details.cat-fold){max-width:1136px!important;margin:0 auto!importa
 .hero-b h1{font-size:clamp(2.1rem,3.6vw,3.1rem);max-width:15ch}
 @media(max-width:700px){.hero-b{display:block;min-height:0}.hero-b .vis{position:static}.hero-b .vis img{height:auto;max-height:210px;object-fit:cover}.hero-b:before{display:none}.hero-b .hero-body{padding-top:20px;margin-top:0;padding-bottom:36px}.hero-b .hero-body>*{max-width:none}}
 </style>
-<div class="cx"><section class="hero" style="padding:0"><div class="wrap"><h1>Vos démarches véhicule et bateau à Monaco, sans vous déplacer.</h1><p>Monaco et Côte d’Azur. Un seul interlocuteur, du premier message à la remise du titre.</p><div class="cta"><a class="btn btn-wa" href="https://wa.me/33613088624">Écrire sur WhatsApp</a><a class="btn btn-ghost" href="#prestations">Choisir ma démarche</a></div></div></section>
+<div class="cx"><section class="hero" style="padding:0"><div class="wrap"><h1>Vos démarches véhicule et bateau à Monaco, sans vous déplacer.</h1><p>Monaco et Côte d’Azur. Un seul interlocuteur, du premier message à la remise du titre.</p><div class="cta"><a class="btn btn-wa" href="https://wa.me/33613088624">Écrire sur WhatsApp</a><a class="btn btn-ghost" href="#prestations">Choisir ma démarche</a></div></div><aside class="hp" aria-label="Accès rapide"><h2>Par où commencer ?</h2><ul>
+<li><a href="03-stc-monaco.html">Immatriculer à Monaco</a></li>
+<li><a href="02-ants-france.html">Obtenir une carte grise française</a></li>
+<li><a href="05-maritime-monaco.html">Immatriculer un bateau</a></li>
+<li><a href="07-pose-plaques.html">Faire poser mes plaques</a></li></ul>
+<p class="hp-sim"><a href="simulateur-stc.html">Simuler à Monaco</a><a href="simulateur-ants.html">Simuler en France</a></p></aside></section>
 <div class="facts"><div class="wrap">
 <div class="fact"><svg viewBox="0 0 40 40"><path d="M5 19 20 6l15 13M9 16v18h22V16M16 34V23h8v11"/></svg><div><b>À domicile ou au bureau</b><span>Nous venons à vous</span></div></div>
 <div class="fact"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="15"/><path d="M20 10v10l7 4"/></svg><div><b>6 h – 20 h, 7 j sur 7</b><span>Y compris entre midi et deux</span></div></div>
@@ -586,7 +640,17 @@ div.wrap:has(>details.cat-fold){max-width:1136px!important;margin:0 auto!importa
 <a class="cat wide" href="07-pose-plaques.html"><img src="images/monaco-ferrari-cache.jpg" alt="" style="object-position:50% 70%"><span class="ic"><svg viewBox="0 0 24 24"><rect x="2.5" y="7" width="19" height="10" rx="1.5"/><path d="M6 12h2M10 12h2M14 12h4"/></svg></span><span class="tx"><h3>Plaques d’immatriculation</h3><p>Nous les posons à votre domicile ou sur votre lieu de travail, sur rendez-vous, à Monaco et sur la Côte d’Azur.</p><span class="go">En savoir plus</span></span></a>
 </div></div></section>
 </div>
-<div class="cx"><section id="methode" style="padding-top:0"><div class="wrap"><h2>Trois étapes, un seul contact.</h2><p class="lead">Vous remettez vos pièces en main propre. Nous faisons le reste.</p>
+<div class="cx"><section id="tarifs" class="tf"><div class="wrap"><h2>Nos honoraires, annoncés avant de commencer.</h2><p class="lead">Le prix de notre prestation est connu d’avance. Les droits et taxes de l’administration se règlent en plus, au montant officiel.</p>
+<div class="tf-grid">
+<a class="tf-i" href="ants-occasion.html" data-k="ants-occasion"><span class="tf-l">Carte grise d’un véhicule d’occasion</span><b class="tf-p">49 €</b><span class="tf-s">Dossier ANTS déposé et suivi</span></a>
+<a class="tf-i" href="ants-import-ue.html" data-k="ants-import-ue"><span class="tf-l">Véhicule importé de l’Union européenne</span><b class="tf-p">169 €</b><span class="tf-s">Quitus fiscal compris</span></a>
+<a class="tf-i" href="stc-neuf.html" data-k="stc-neuf"><span class="tf-l">Immatriculation à Monaco</span><b class="tf-p">dès 199 €</b><span class="tf-s">Dossier STC préparé et déposé</span></a>
+<a class="tf-i" href="07-pose-plaques.html" data-k="stc-pose-plaque"><span class="tf-l">Pose de plaques à domicile</span><b class="tf-p">49 €</b><span class="tf-s">Hors coût des plaques</span></a>
+</div>
+<div class="tf-act"><a class="btn btn-wa" href="simulateur-ants.html">Simuler une carte grise</a><a class="btn btn-ghost" href="simulateur-stc.html">Simuler une immatriculation à Monaco</a></div>
+<p class="tf-note">Les simulateurs calculent les taxes officielles et ajoutent nos honoraires pour vous donner le coût total estimé.</p></div></section></div>
+<script src="honoraires.js"></script><script>(function(){var H=window.HONORAIRES||{};document.querySelectorAll('.tf-i[data-k]').forEach(function(a){var v=(H[a.dataset.k]||'').trim(),p=a.querySelector('.tf-p');if(!v){a.style.display='none';return}if(/^à partir de/i.test(v)){p.innerHTML='<small>dès</small>'+v.replace(/^à partir de\s*/i,'')}else p.textContent=v})})();</script>
+<div class="cx"><section id="methode" style="padding-top:88px"><div class="wrap"><h2>Trois étapes, un seul contact.</h2><p class="lead">Vous remettez vos pièces en main propre. Nous faisons le reste.</p>
 <div class="steps"><div class="step"><h3>Vous nous contactez</h3><p>Un message ou un appel : nous identifions la bonne démarche et la liste exacte des pièces.</p></div><div class="step"><h3>Nous préparons et déposons</h3><p>Dossier vérifié avant dépôt, puis suivi auprès de l’administration.</p></div><div class="step"><h3>Vous recevez votre titre</h3><p>Remise en main propre, ou livraison sécurisée.</p></div></div></div></section>
 </div>
 <div class="wrap" style="padding-top:8px;padding-bottom:36px"><details class="cat-fold"><summary>Voir toutes les démarches en détail</summary>
