@@ -226,7 +226,29 @@
 <meta property="og:image" content="https://www.marir-service.com/images/monaco-port-hercule-panorama.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="page-detail.css">
-</head>
+<style id="btn-v8">/* v8 — boutons : système unifié */
+:where(a,button,summary):focus-visible{outline:2px solid #E3B184;outline-offset:3px}
+.cta a,.s-cta-x,.s-btn,.btn-primary,.cta-btn,.cx .btn,.cta-btns a,.submit-btn,.btn-contact{position:relative;overflow:hidden;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:46px;letter-spacing:.01em;border-radius:999px!important;font-weight:600;cursor:pointer;text-decoration:none;-webkit-tap-highlight-color:transparent;transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s,background .25s,color .25s,border-color .25s!important}
+.cta a,.s-cta-x,.btn-primary,.cx .btn-wa,.submit-btn{background:linear-gradient(135deg,#E3B184 0%,#C98F5E 55%,#9A7240 100%)!important;color:#0A1220!important;border:0!important;box-shadow:0 1px 0 rgba(255,255,255,.45) inset,0 10px 28px -8px rgba(201,143,94,.65)}
+.cta a::before,.s-cta-x::before,.btn-primary::before,.cx .btn-wa::before,.submit-btn::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.55) 50%,transparent 70%);transform:translateX(-120%);transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.cta a:hover::before,.s-cta-x:hover::before,.btn-primary:hover::before,.cx .btn-wa:hover::before,.submit-btn:hover::before{transform:translateX(120%)}
+.cta a:hover,.s-cta-x:hover,.btn-primary:hover,.cx .btn-wa:hover,.submit-btn:hover{transform:translateY(-2px);box-shadow:0 1px 0 rgba(255,255,255,.5) inset,0 16px 36px -8px rgba(201,143,94,.8)}
+.cta a:active,.s-cta-x:active,.btn-primary:active,.cx .btn-wa:active,.submit-btn:active,.cx .btn-ghost:active,.s-btn:active{transform:translateY(0) scale(.97);transition-duration:.1s!important}
+.cx .btn-ghost,.s-gh,.cta-btn{background:rgba(243,237,226,.04)!important;border:1px solid rgba(227,177,132,.55)!important;color:#F3EDE2!important;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.cx .btn-ghost:hover,.s-gh:hover,.cta-btn:hover{background:rgba(227,177,132,.16)!important;border-color:#E3B184!important;transform:translateY(-2px);box-shadow:0 12px 28px -12px rgba(0,0,0,.6)}
+.s-wa,.cta-btns a[href*="wa.me"],.mbar a[href*="wa.me"]{background:#1FA855!important;color:#fff!important;border:0!important;box-shadow:0 10px 26px -10px rgba(31,168,85,.7)}
+.s-wa:hover{transform:translateY(-2px);box-shadow:0 16px 34px -10px rgba(31,168,85,.85)}
+.cta-btns a,.mbar a{border-radius:999px!important;min-height:48px}
+.cta-btns a[href^="tel"],.mbar a[href^="tel"]{background:#1C6FEB;box-shadow:0 10px 26px -10px rgba(28,111,235,.7)}
+.cta a::after,.s-cta-x::after{content:"";width:.5em;height:.5em;border-top:2px solid currentColor;border-right:2px solid currentColor;transform:rotate(45deg);transition:transform .3s;margin-left:.1em}
+.cta a:hover::after,.s-cta-x:hover::after{transform:translateX(4px) rotate(45deg)}
+.chip,.tabs a,.tabs button{transition:transform .25s,background .2s,border-color .2s}
+.chip:hover,.tabs a:hover{transform:translateY(-1px)}
+@media(max-width:520px){.cta a,.s-cta-x,.cx .btn{width:100%}}
+@media(prefers-reduced-motion:reduce){.cta a,.s-cta-x,.s-btn,.cx .btn,.btn-primary{transition:none!important}.cta a::before,.s-cta-x::before{display:none}}
+
+button{border-radius:999px!important;min-height:44px;transition:transform .3s,background .2s,border-color .2s!important}button:hover{transform:translateY(-2px);background:rgba(227,177,132,.16)!important;border-color:#E3B184!important}button:active{transform:scale(.97)}
+</style></head>
 <body>
 
 <header>

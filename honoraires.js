@@ -102,3 +102,39 @@ window.HONORAIRES = {
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
 })();
+
+/* Bouton flottant « Trouver ma démarche » sur les pages de détail */
+(function(){
+  if(/demarches\.html|index\.html|mentions-legales|06-contact/.test(location.pathname)||location.pathname==='/')return;
+  function add(){
+    var a=document.createElement('a');a.id='msa-guide-pill';a.href='demarches.html';a.textContent='Trouver ma démarche';
+    a.style.cssText='position:fixed;left:16px;bottom:16px;z-index:60;display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;background:linear-gradient(135deg,#E3B184,#C98F5E);color:#0A1220;font:600 .86rem/1 "Public Sans",system-ui,sans-serif;text-decoration:none;box-shadow:0 14px 30px -10px rgba(0,0,0,.45)';
+    document.body.appendChild(a);
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',add);else add();
+})();
+
+/* msa-enbref : bandeau « En bref » + pièces à cocher sur les pages de démarche */
+(function(){
+  function go(){
+    var main=document.querySelector('main');var pieces=document.getElementById('pieces');
+    if(!main||!pieces||document.querySelector('.enbref'))return;
+    var multi=pieces.querySelectorAll('details').length>1;var lis=multi?[]:[].slice.call(pieces.querySelectorAll('.doc-list li')).filter(function(l){return !l.classList.contains('subh')});
+    var hs=document.querySelector('[data-honoraires]');var key=hs&&hs.getAttribute('data-honoraires');
+    var H=window.HONORAIRES||{};var v=key&&H[key];v=(typeof v==='string'&&v.replace(/\s/g,''))?v:'';
+    var t=(document.querySelector('h1')||{}).textContent||document.title;
+    var box=document.createElement('div');box.className='enbref';
+    var html='';
+    if(v)html+='<div><span>Nos honoraires</span><b>'+v.replace(/</g,'&lt;')+'</b></div>';
+    if(lis.length)html+='<div><span>Pièces à prévoir</span><b>'+lis.length+'</b></div>';
+    html+='<p>Nous contrôlons chaque pièce avant le dépôt et suivons votre dossier jusqu\'à la remise du titre.</p><a href="https://wa.me/33613088624?text='+encodeURIComponent('Bonjour, je souhaite : '+t.trim())+'">Écrire sur WhatsApp</a>';
+    box.innerHTML=html;main.insertBefore(box,main.firstChild);
+    if(multi){var cc=pieces.querySelectorAll('.doc-list');[].forEach.call(cc,function(ul){[].forEach.call(ul.querySelectorAll('li:not(.subh)'),function(l){l.classList.add('tick');l.addEventListener('click',function(e){if(e.target.closest('a'))return;l.classList.toggle('ok')})})})}
+    if(lis.length){
+      var c=document.createElement('p');c.className='pcount';var list=pieces.querySelector('.doc-list');list.parentNode.insertBefore(c,list);
+      function upd(){var n=pieces.querySelectorAll('.doc-list li.ok').length;c.textContent='Touchez une pièce pour la cocher : '+n+' prête'+(n>1?'s':'')+' sur '+lis.length}
+      lis.forEach(function(l){l.classList.add('tick');l.addEventListener('click',function(e){if(e.target.closest('a'))return;l.classList.toggle('ok');upd()})});upd();
+    }
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
+})();

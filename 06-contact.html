@@ -259,7 +259,7 @@
     }
   });
 
-  document.getElementById('contactForm').addEventListener('submit', function(e){
+  var cf=document.getElementById('contactForm');if(cf)cf.addEventListener('submit', function(e){
     e.preventDefault();
     var nom = document.getElementById('nom').value.trim();
     var email = document.getElementById('email').value.trim();
