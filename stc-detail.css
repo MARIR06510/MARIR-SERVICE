@@ -136,3 +136,9 @@ body .switcher a.active{background:linear-gradient(135deg,#E3B184,#C98F5E)!impor
 body .s-hero h1{max-width:22ch!important;font-size:clamp(2rem,4.2vw,3.3rem)!important;line-height:1.08!important}
 
 @media(max-width:700px){#msa-guide-pill{display:none!important}}
+
+/* harmonie-v17 : WhatsApp doré, Appeler sobre, partout */
+.s-wa,.b-wa,.cta-btns a[href*="wa.me"],.mbar a[href*="wa.me"],.enbref a{background:linear-gradient(135deg,#E3B98F,#C98F5E)!important;color:#0A1220!important;border:0!important;box-shadow:0 12px 26px -12px rgba(201,143,94,.75)!important}
+.s-wa:hover,.b-wa:hover,.enbref a:hover{box-shadow:0 16px 34px -10px rgba(201,143,94,.9)!important}
+.cta-btns a[href^="tel"],.mbar a[href^="tel"],.b-tel,.b-call{background:transparent!important;color:#F3EDE2!important;border:1px solid rgba(201,143,94,.7)!important;box-shadow:none!important}
+.mbar{background:rgba(12,21,38,.96)!important;border-top:1px solid rgba(217,167,122,.35)!important}

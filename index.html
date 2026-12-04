@@ -489,25 +489,25 @@ section{padding:100px 0}
 .cx .hero h1{font-size:clamp(2.3rem,4.7vw,4rem)!important;max-width:17ch!important;line-height:1.06!important}
 .cx .hero p{font-size:1.12rem;max-width:44ch}
 .cx #prestations h2,.cx #methode h2{position:relative;padding-top:22px}
-.cx #prestations h2::before,.cx #methode h2::before{content:"";position:absolute;top:0;left:0;width:54px;height:3px;background:linear-gradient(90deg,#1F4FA8 0 50%,#C98F5E 50% 100%)}
+.cx #prestations h2::before,.cx #methode h2::before{content:"";position:absolute;top:0;left:0;width:54px;height:3px;background:linear-gradient(90deg,#C98F5E 0 50%,#C98F5E 50% 100%)}
 .cx .cat .go::after{content:"→";display:inline-block;margin-left:10px;transition:transform .3s}
 .cx .cat:hover .go::after{transform:translateX(7px)}
 .cx .cat.wide .tx{width:54%}
 .cx .cat .ic{transition:background .3s,border-color .3s}
-.cx .cat:hover .ic{background:#1F4FA8;border-color:#1F4FA8}
+.cx .cat:hover .ic{background:#C98F5E;border-color:#C98F5E}
 .cx .steps{counter-reset:st}
 .cx .step{counter-increment:st}
-.cx .step::before{content:counter(st)!important;display:grid;place-items:center;top:-50px!important;width:32px!important;height:32px!important;background:#1F4FA8!important;border:0!important;color:#fff;font:500 .95rem var(--sans)}
+.cx .step::before{content:counter(st)!important;display:grid;place-items:center;top:-50px!important;width:32px!important;height:32px!important;background:#A8693A!important;border:0!important;color:#fff;font:500 .95rem var(--sans)}
 .cx .step::after{display:none!important}
 .cx .steps::before{top:-34px!important;top:-34px}
 .cx .steps{padding-top:56px!important}
 .cx .steps::before{top:22px!important}
 .cx .step::before{top:-48px!important}
 .cat-fold{border:0!important;background:transparent!important;overflow:visible!important}
-.cat-fold>summary{background:#fff;border:1px solid #D5DBE5;border-left:4px solid #1F4FA8;border-radius:3px;padding:20px 24px!important;color:#0B1A2E!important;font:400 1.15rem var(--serif)!important;display:flex;align-items:center;justify-content:space-between;transition:box-shadow .2s}
+.cat-fold>summary{background:#fff;border:1px solid #D5DBE5;border-left:4px solid #C98F5E;border-radius:3px;padding:20px 24px!important;color:#0B1A2E!important;font:400 1.15rem var(--serif)!important;display:flex;align-items:center;justify-content:space-between;transition:box-shadow .2s}
 .cat-fold>summary:hover{box-shadow:0 10px 26px rgba(31,79,168,.14)}
-.cat-fold>summary::after{content:"+"!important;float:none!important;width:32px;height:32px;border-radius:50%;border:1px solid #1F4FA8;color:#1F4FA8;display:flex;align-items:center;justify-content:center;font:300 1.2rem var(--sans)}
-.cat-fold[open]>summary::after{content:"−"!important;background:#1F4FA8;color:#fff}
+.cat-fold>summary::after{content:"+"!important;float:none!important;width:32px;height:32px;border-radius:50%;border:1px solid #C98F5E;color:#8A5A2E;display:flex;align-items:center;justify-content:center;font:300 1.2rem var(--sans)}
+.cat-fold[open]>summary::after{content:"−"!important;background:#C98F5E;color:#fff}
 .cat-fold[open]>summary{margin-bottom:14px}
 #zone{padding:56px 0 24px!important}
 #zone .section-head h2{font-size:1.5rem!important}
@@ -517,13 +517,13 @@ section{padding:100px 0}
 div.wrap:has(>details.cat-fold){max-width:1136px!important;margin:0 auto!important;padding:8px 0 36px!important}
 @media(max-width:1180px){div.wrap:has(>details.cat-fold){padding:8px 20px 36px!important}}
 .cat-fold details.svc summary::after{grid-column:-2}
-.cat-fold details.svc{border:1px solid #D5DBE5!important;border-left:4px solid #1F4FA8!important;border-radius:3px;background:#fff;margin:0 0 10px!important;transition:box-shadow .2s}
+.cat-fold details.svc{border:1px solid #D5DBE5!important;border-left:4px solid #C98F5E!important;border-radius:3px;background:#fff;margin:0 0 10px!important;transition:box-shadow .2s}
 .cat-fold details.svc:last-of-type{border-bottom:1px solid #D5DBE5!important}
 .cat-fold details.svc:hover,.cat-fold details.svc[open]{box-shadow:0 10px 26px rgba(31,79,168,.12)}
 .cat-fold details.svc summary{display:grid!important;grid-template-columns:1fr auto 34px;align-items:center;gap:14px;padding:18px 20px!important;color:#0B1A2E!important;font-size:1.1rem!important}
-.cat-fold details.svc summary .svc-tag{display:inline-block!important;margin:0!important;justify-self:end;background:#E7EEFA;color:#1F4FA8!important;font-weight:600!important;font-size:.66rem!important;letter-spacing:.07em;padding:5px 10px;border-radius:2px;white-space:nowrap}
-.cat-fold details.svc summary::after{content:"+"!important;width:30px;height:30px;border-radius:50%;border:1px solid #1F4FA8;color:#1F4FA8!important;display:flex;align-items:center;justify-content:center;font-size:1.1rem;line-height:1}
-.cat-fold details.svc[open] summary::after{background:#1F4FA8;color:#fff!important;transform:none!important;content:"−"!important}
+.cat-fold details.svc summary .svc-tag{display:inline-block!important;margin:0!important;justify-self:end;background:#F6EBDD;color:#8A5A2E!important;font-weight:600!important;font-size:.66rem!important;letter-spacing:.07em;padding:5px 10px;border-radius:2px;white-space:nowrap}
+.cat-fold details.svc summary::after{content:"+"!important;width:30px;height:30px;border-radius:50%;border:1px solid #C98F5E;color:#8A5A2E!important;display:flex;align-items:center;justify-content:center;font-size:1.1rem;line-height:1}
+.cat-fold details.svc[open] summary::after{background:#C98F5E;color:#fff!important;transform:none!important;content:"−"!important}
 .cat-fold .doc-list{padding:0 20px 20px!important}
 .cat-fold .doc-list li{color:#33415C!important}
 @media(max-width:640px){.cat-fold details.svc summary{grid-template-columns:1fr 34px}.cat-fold details.svc summary .svc-tag{grid-column:1;grid-row:2;justify-self:start;white-space:normal}.cat-fold details.svc summary::after{grid-column:2;grid-row:1/span 2}}
@@ -768,7 +768,7 @@ header.scrolled-x{background:rgba(8,14,26,.72)!important;-webkit-backdrop-filter
 /* --- grand texte contour, lié au défilement --- */
 .bigtype{background:#fff;overflow:hidden;padding:54px 0 46px;border-top:1px solid #E1E6EC}
 .bigtype .row{display:flex;width:max-content;will-change:transform;font:300 italic clamp(4rem,11vw,10rem)/1 var(--serif,'Fraunces',serif);letter-spacing:-.03em;white-space:nowrap;color:transparent;-webkit-text-stroke:1.2px #C98F5E}
-.bigtype .row+.row{margin-top:-.08em;-webkit-text-stroke-color:#1F4FA8;opacity:.9}
+.bigtype .row+.row{margin-top:-.08em;-webkit-text-stroke-color:#C98F5E;opacity:.9}
 .bigtype .row span{padding-right:.5em}
 .bigtype .row span.f{color:#0A1220;-webkit-text-stroke:0}
 
@@ -790,7 +790,7 @@ header{view-transition-name:site-header}
 /* méthode : film épinglé */
 body #methode.story{background:#0A1220!important;color:#F3EDE2;padding:0!important;height:330vh;position:relative}
 .story-pin{position:sticky;top:0;height:100vh;display:flex;align-items:center;overflow:hidden}
-.story-pin::before{content:"";position:absolute;inset:0;background:radial-gradient(900px 600px at 78% 40%,rgba(31,79,168,.28),transparent 65%),radial-gradient(700px 500px at 10% 90%,rgba(201,143,94,.12),transparent 70%)}
+.story-pin::before{content:"";position:absolute;inset:0;background:radial-gradient(900px 600px at 78% 40%,rgba(201,143,94,.12),transparent 65%),radial-gradient(700px 500px at 10% 90%,rgba(201,143,94,.12),transparent 70%)}
 .story-grid{position:relative;display:grid;grid-template-columns:1fr 1.1fr;gap:72px;align-items:center;width:100%}
 .cx .story h2{color:#F3EDE2;max-width:14ch}
 .cx .story .lead{color:#A9B7CD;margin-bottom:40px}
@@ -906,7 +906,43 @@ body #methode .sc h3{color:#0A1220!important}
 body #methode .sc p{color:#4a5468!important}
 body #methode .sc .num{color:#9A7240!important}
 body #methode .sc .ill,body #methode .sc .ill *{stroke:#9A7240!important}
-</style><style id="finish-v12">body section.security-band{padding:56px 0!important;min-height:0!important}body section.sec-quote{padding:84px 0!important}body #chiffres.sec-stats{padding:56px 0!important}@media(max-width:900px){body section.security-band{padding:40px 0!important}body section.sec-quote{padding:60px 0!important}}</style><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png"><link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#0A1220"><style id="mbar-v14">.mbar a[href^="tel"]{background:transparent!important;color:#F3EDE2!important;border:1px solid rgba(201,143,94,.7)!important;box-shadow:none!important}.mbar a[href*="wa.me"]{background:linear-gradient(135deg,#E3B98F,#C98F5E)!important;color:#0A1220!important;border:0!important;box-shadow:0 10px 26px -12px rgba(201,143,94,.7)!important}</style><style id="cats-v15">body .cx #prestations{background:var(--nuit);color:var(--ivoire)}body .cx #prestations h2{color:var(--ivoire)}body .cx #prestations .lead{color:#B9C2D1}body .cx #prestations h2::before{background:#C98F5E}body .cx .cat{border-radius:18px;box-shadow:none}body .cx .cats{gap:14px}</style></head>
+</style><style id="finish-v12">body section.security-band{padding:56px 0!important;min-height:0!important}body section.sec-quote{padding:84px 0!important}body #chiffres.sec-stats{padding:56px 0!important}@media(max-width:900px){body section.security-band{padding:40px 0!important}body section.sec-quote{padding:60px 0!important}}</style><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png"><link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#0A1220"><style id="mbar-v14">.mbar a[href^="tel"]{background:transparent!important;color:#F3EDE2!important;border:1px solid rgba(201,143,94,.7)!important;box-shadow:none!important}.mbar a[href*="wa.me"]{background:linear-gradient(135deg,#E3B98F,#C98F5E)!important;color:#0A1220!important;border:0!important;box-shadow:0 10px 26px -12px rgba(201,143,94,.7)!important}</style><style id="cats-v15">body .cx #prestations{background:var(--nuit);color:var(--ivoire)}body .cx #prestations h2{color:var(--ivoire)}body .cx #prestations .lead{color:#B9C2D1}body .cx #prestations h2::before{background:#C98F5E}body .cx .cat{border-radius:18px;box-shadow:none}body .cx .cats{gap:14px}</style><style id="alt-v17">
+body .cx .tf{background:#F3EDE2;color:#0A1220}
+body .cx .tf h2{color:#0A1220}body .cx .tf .lead{color:#4A5568}
+body .cx .tf .tf-grid{border-top-color:rgba(10,18,32,.16)}
+body .cx .tf .tf-i{color:#0A1220;border-bottom-color:rgba(10,18,32,.16)}
+body .cx .tf .tf-i+.tf-i,body .cx .tf .tf-i:nth-child(even){border-left-color:rgba(10,18,32,.16)}
+body .cx .tf .tf-l{color:#3B4658}body .cx .tf .tf-p{color:#0A1220}body .cx .tf .tf-p small{color:#A8693A}body .cx .tf .tf-s{color:#6B7689}
+body .cx .tf .tf-note{color:#5B6578}
+body .cx .tf .tf-i:hover .tf-p{text-shadow:none}
+body .cx #methode{background:#FBF8F3}
+body .cx .tf h2::before{background:#C98F5E}
+</style><style id="alt-v17b">body .cx #methode.story,body #methode.story{background:#FBF8F3!important}body #methode.story::before,body #methode.story::after{display:none!important}
+body .cx .tf .btn-ghost{color:#0A1220!important;border:1px solid rgba(10,18,32,.45)!important;background:transparent!important}
+body .cx .tf .btn-ghost:hover{background:rgba(201,143,94,.18)!important;border-color:#A8693A!important}</style><style id="top-v18">
+body .cx .hero{background-color:#0A1220!important}
+body .cx .hero-bg{background:radial-gradient(70% 55% at 78% 30%,rgba(201,143,94,.38),transparent 70%),radial-gradient(60% 50% at 10% 100%,rgba(237,201,163,.14),transparent 70%),linear-gradient(160deg,#14233D 0%,#0A1220 62%)}
+body .cx .hero::before{background:linear-gradient(90deg,rgba(7,12,22,.82) 0%,rgba(7,12,22,.5) 42%,rgba(7,12,22,0) 80%),linear-gradient(0deg,rgba(7,12,22,.5),transparent 32%)}
+@media(max-width:700px){body .cx .hero::before{background:linear-gradient(180deg,rgba(7,12,22,.35) 0%,rgba(7,12,22,.6) 45%,rgba(7,12,22,.9) 100%)}}
+</style><style id="num-v19">body #methode .sc .num{display:grid!important;place-items:center;width:44px;height:44px;margin:0 0 26px;border-radius:50%;border:1.5px solid #C98F5E;background:transparent;font:400 1.15rem/1 var(--serif,"Fraunces",serif);font-style:normal;letter-spacing:0;color:#A8693A}body #methode .sc .num::after{display:none}
+body #methode .story-nav li i{display:inline-grid!important;place-items:center;width:30px;height:30px;min-width:30px;border-radius:50%;border:1px solid currentColor;font:400 .85rem/1 var(--serif,"Fraunces",serif);font-style:normal;letter-spacing:0;margin-right:4px}</style><style id="light-top-v20">
+body .hp-dock{background:linear-gradient(180deg,transparent 0,transparent 70px,#F3EDE2 70px);padding-bottom:44px}
+@media(max-width:900px){body .hp-dock{background:#F3EDE2;padding:30px 0 34px}}
+body .msa-search label{color:#0A1220}
+body .ms-box{background:#fff;border:1px solid rgba(168,105,58,.5);box-shadow:0 18px 40px -24px rgba(10,18,32,.45)}
+body .ms-box:focus-within{border-color:#C98F5E;box-shadow:0 18px 40px -24px rgba(10,18,32,.45),0 0 0 4px rgba(201,143,94,.22)}
+body .ms-box svg{stroke:#A8693A}
+body .ms-box input{color:#0A1220}body .ms-box input::placeholder{color:#6B7689}
+body #msa-x{background:rgba(10,18,32,.08);color:#0A1220}
+body .ms-chips button{background:#fff;border:1px solid rgba(10,18,32,.18);color:#3B4658}
+body .ms-chips button:hover{background:rgba(201,143,94,.16);border-color:#C98F5E}
+body .ms-chips a.ms-guide,body .ms-chips .ms-guide{color:#0A1220}
+body .cx .facts{background:#E9E0D0;color:#0A1220;border-top:0;border-bottom:1px solid rgba(10,18,32,.1)}
+body .cx .fact{border-left-color:rgba(10,18,32,.14)}
+body .cx .fact b{color:#0A1220}body .cx .fact span{color:#4A5568}
+body .cx .fact svg{stroke:#A8693A}
+@media(max-width:900px){body .cx .fact{border-top:1px solid rgba(10,18,32,.1)}}
+</style></head>
 <body><script id="intro-early">(function(){try{var RM=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches,skip=false;try{skip=!!sessionStorage.getItem('msa-intro')}catch(e){}
 var ref=document.referrer||'';if(ref&&ref.indexOf(location.host)>-1&&!(performance.navigation&&performance.navigation.type===1))skip=true;
 if(RM||skip||!document.body)return;
@@ -974,8 +1010,8 @@ setTimeout(function(){document.documentElement.style.overflow='';d.remove()},300
 <div class="ribbon" aria-hidden="true"><div class="ribbon-track"><span>Immatriculation à Monaco</span><span>Carte grise en France</span><span>Estampille</span><span>Duplicata</span><span>Pavillon monégasque</span><span>Permis de conduire international</span><span>Pose de plaques à domicile</span><span>Quitus fiscal</span><span>Véhicule importé</span><span>Changement de titulaire</span><span>Immatriculation à Monaco</span><span>Carte grise en France</span><span>Estampille</span><span>Duplicata</span><span>Pavillon monégasque</span><span>Permis de conduire international</span><span>Pose de plaques à domicile</span><span>Quitus fiscal</span><span>Véhicule importé</span><span>Changement de titulaire</span></div></div>
 <section id="prestations"><div class="wrap"><h2>Quelle démarche vous concerne ?</h2><p class="lead">Chaque page vous indique les pièces à fournir, le tarif et les délais.</p>
 <div class="cats">
-<a class="cat big" href="03-stc-monaco.html"><img src="images/monaco-porsche-stc.jpg" alt=""><span class="ic"><svg viewBox="0 0 24 24"><path d="M3 15v-3l2-5h14l2 5v3M3 15h18M3 15v3h3v-3M18 15v3h3v-3"/><circle cx="7.5" cy="12" r=".6"/><circle cx="16.5" cy="12" r=".6"/></svg></span><span class="tx"><h3>Immatriculer à Monaco</h3><p>Véhicule neuf, d’occasion ou venant de l’étranger : immatriculation, estampille, duplicata.</p><span class="go">Voir les démarches</span></span></a>
-<a class="cat" href="02-ants-france.html"><img src="images/card-ants-porsche.webp" alt=""><span class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="1.5"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></span><span class="tx"><h3>Immatriculer en France</h3><p>Carte grise, changement de titulaire ou d’adresse, duplicata.</p><span class="go">Voir les démarches</span></span></a>
+<a class="cat big" href="03-stc-monaco.html"><img src="images/monaco-porsche-stc.jpg" alt=""><span class="ic"><svg viewBox="0 0 24 24"><path d="M3 15v-3l2-5h14l2 5v3M3 15h18M3 15v3h3v-3M18 15v3h3v-3"/><circle cx="7.5" cy="12" r=".6"/><circle cx="16.5" cy="12" r=".6"/></svg></span><span class="tx"><h3>Immatriculation à Monaco</h3><p>Véhicule neuf, d’occasion ou venant de l’étranger : immatriculation, estampille, duplicata.</p><span class="go">Voir les démarches</span></span></a>
+<a class="cat" href="02-ants-france.html"><img src="images/card-ants-porsche.webp" alt=""><span class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="1.5"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></span><span class="tx"><h3>Immatriculation en France</h3><p>Carte grise, changement de titulaire ou d’adresse, duplicata.</p><span class="go">Voir les démarches</span></span></a>
 <a class="cat" href="05-maritime-monaco.html"><img src="images/monaco-yachts-port.jpg" alt="" style="object-position:85% 88%"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="2"/><path d="M12 7v14M7 11h10M4 15c0 3 3.5 6 8 6s8-3 8-6"/></svg></span><span class="tx"><h3>Bateau</h3><p>Pavillon monégasque ou français, vente, permis.</p><span class="go">Voir les démarches</span></span></a>
 <a class="cat wide" href="07-pose-plaques.html"><img src="images/monaco-ferrari-cache.jpg" alt="" style="object-position:50% 70%"><span class="ic"><svg viewBox="0 0 24 24"><rect x="2.5" y="7" width="19" height="10" rx="1.5"/><path d="M6 12h2M10 12h2M14 12h4"/></svg></span><span class="tx"><h3>Plaques d’immatriculation</h3><p>Nous les posons à votre domicile ou sur votre lieu de travail, sur rendez-vous, à Monaco et sur la Côte d’Azur.</p><span class="go">En savoir plus</span></span></a>
 </div></div></section>
@@ -992,11 +1028,11 @@ setTimeout(function(){document.documentElement.style.overflow='';d.remove()},300
 <script src="honoraires.js"></script><script>(function(){var H=window.HONORAIRES||{};document.querySelectorAll('.tf-i[data-k]').forEach(function(a){var v=(H[a.dataset.k]||'').trim(),p=a.querySelector('.tf-p');if(!v){a.style.display='none';return}if(/^à partir de/i.test(v)){p.innerHTML='<small>dès</small>'+v.replace(/^à partir de\s*/i,'')}else p.textContent=v})})();</script>
 <div class="cx"><section id="methode" class="story"><div class="story-pin"><div class="wrap story-grid">
 <div class="story-l"><h2>Trois étapes, un seul contact.</h2><p class="lead">Vous remettez vos pièces en main propre. Nous faisons le reste.</p>
-<ol class="story-nav"><li class="on"><i>I</i>Vous nous contactez</li><li><i>II</i>Nous préparons et déposons</li><li><i>III</i>Vous recevez votre titre</li></ol></div>
+<ol class="story-nav"><li class="on"><i>1</i>Vous nous contactez</li><li><i>2</i>Nous préparons et déposons</li><li><i>3</i>Vous recevez votre titre</li></ol></div>
 <div class="story-r">
-<div class="sc on"><span class="num" aria-hidden="true">I</span><div class="ill"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" d="M10 16h62a6 6 0 0 1 6 6v30a6 6 0 0 1-6 6H44L28 72V58H10a6 6 0 0 1-6-6V22a6 6 0 0 1 6-6z"/><path pathLength="1" d="M18 30h46M18 40h30"/><path pathLength="1" d="M60 78h26a6 6 0 0 0 6-6V50"/></svg></div><h3>Vous nous contactez</h3><p>Un message ou un appel : nous identifions la bonne démarche et la liste exacte des pièces.</p></div>
-<div class="sc"><span class="num" aria-hidden="true">II</span><div class="ill"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" d="M22 6h38l22 22v62H22z"/><path pathLength="1" d="M60 6v22h22"/><path pathLength="1" d="M36 58l12 12 22-26"/></svg></div><h3>Nous préparons et déposons</h3><p>Dossier vérifié avant dépôt, puis suivi auprès de l’administration.</p></div>
-<div class="sc"><span class="num" aria-hidden="true">III</span><div class="ill"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect pathLength="1" x="6" y="24" width="88" height="54" rx="4"/><path pathLength="1" d="M16 40h34M16 52h24M16 64h30"/><circle pathLength="1" cx="72" cy="52" r="12"/><path pathLength="1" d="M66 52l4 4 8-9"/></svg></div><h3>Vous recevez votre titre</h3><p>Remise en main propre, ou livraison sécurisée.</p></div>
+<div class="sc on"><span class="num" aria-hidden="true">1</span><div class="ill"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" d="M10 16h62a6 6 0 0 1 6 6v30a6 6 0 0 1-6 6H44L28 72V58H10a6 6 0 0 1-6-6V22a6 6 0 0 1 6-6z"/><path pathLength="1" d="M18 30h46M18 40h30"/><path pathLength="1" d="M60 78h26a6 6 0 0 0 6-6V50"/></svg></div><h3>Vous nous contactez</h3><p>Un message ou un appel : nous identifions la bonne démarche et la liste exacte des pièces.</p></div>
+<div class="sc"><span class="num" aria-hidden="true">2</span><div class="ill"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" d="M22 6h38l22 22v62H22z"/><path pathLength="1" d="M60 6v22h22"/><path pathLength="1" d="M36 58l12 12 22-26"/></svg></div><h3>Nous préparons et déposons</h3><p>Dossier vérifié avant dépôt, puis suivi auprès de l’administration.</p></div>
+<div class="sc"><span class="num" aria-hidden="true">3</span><div class="ill"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect pathLength="1" x="6" y="24" width="88" height="54" rx="4"/><path pathLength="1" d="M16 40h34M16 52h24M16 64h30"/><circle pathLength="1" cx="72" cy="52" r="12"/><path pathLength="1" d="M66 52l4 4 8-9"/></svg></div><h3>Vous recevez votre titre</h3><p>Remise en main propre, ou livraison sécurisée.</p></div>
 </div><div class="story-bar" aria-hidden="true"><i></i></div></div></div></section>
 <section id="etranger" class="imp"><div class="wrap">
 <div class="imp-h"><h2>Véhicule venu de l’étranger ? Le bon dossier dès le départ.</h2><p>Selon la provenance de votre véhicule, le dossier n’est pas le même. Choisissez la vôtre : nous nous chargeons du reste.</p></div>
