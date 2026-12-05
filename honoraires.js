@@ -138,3 +138,11 @@ window.HONORAIRES = {
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
 })();
+
+/* Assistant de démarches (assistant.js + assistant-data.js) */
+(function(){
+  var cs=document.currentScript,base=cs&&cs.src?cs.src.replace(/[^\/]*$/,''):'';
+  function load(src,cb){var s=document.createElement('script');s.src=base+src;s.async=false;s.onload=cb;document.head.appendChild(s)}
+  function go(){load('assistant-data.js',function(){load('assistant.js')})}
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
+})();
